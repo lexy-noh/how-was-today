@@ -2,9 +2,9 @@
 
 A Home Screen widget for iPhone that asks one question a day. You answer with one emoji, and by December 31 your year is a grid of 365 of them.
 
-<img src="images/large-filled-year.jpg" alt="The Large widget with all 365 days of the year filled with emoji faces, above a row of five default emojis and a three-dots menu key" width="420">
+<img src="images/large-filled-year.png" alt="The Large widget with all 365 days of the year filled with emoji faces, above a row of five default emojis and a three-dots menu key" width="420">
 
-*A mockup of the Large size at the end of a fully logged year, made under the widget's working title, Emoji year.*
+*A mockup of the Large size at the end of a fully logged year.*
 
 Designed by [Lexy Noh](https://www.linkedin.com/in/lexy-noh) and built with Claude, as a Claude Home Screen widget.
 
