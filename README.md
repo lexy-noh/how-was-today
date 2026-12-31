@@ -42,3 +42,7 @@ Claude builds each widget fresh, so yours will match this one in behavior and ma
 - iOS draws no text smaller than 11 pt, which is why the full year of emojis appears only in the Large size.
 - Your emojis are stored in the widget on your device and in your Claude account. Nothing is sent anywhere else.
 - Whether your wallpaper shows through the background depends on iOS. For a see-through widget, iOS's own Clear Home Screen style is the reliable route.
+
+## License
+
+[MIT](LICENSE). Use it, change it, and share it; keep the notice.
