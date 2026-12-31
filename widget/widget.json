@@ -1,0 +1,27 @@
+{
+ "skill": "97be1c24.bbb73603",
+ "harness": "1.1",
+ "name": "How Was Today",
+ "prompt": "A widget like the Year in progress dot grid, but I add one emoji per day for what my day was like, and it adds to the tally so by the end of the year there are 365 emojis. I can pick any emoji, not only a fixed few. The five presets are 🙂😢😡🥰🤕 beside the three-dots menu, and in that menu I can change the presets. The top line of the menu's first page shows Default: with the five emojis and a pencil at its end to edit them. The widget has a mostly transparent background color that I can change.",
+ "look": {
+  "level": 3,
+  "style": "Dot grid diary",
+  "idea": "The year as day cells that fill with emojis",
+  "hero": "grid of 365 day cells, emojis where logged",
+  "archetype": "dots",
+  "palette": "white card, ink, blue for today",
+  "type": "default, title 17 semibold, words 13"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "input": true,
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
